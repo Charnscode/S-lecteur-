@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sélecteurs CSS - Charns Code</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+  <h1 id="main-title">Tableau des Sélecteurs CSS</h1>
+
+  <select id="language" class="lang-select" onchange="switchLanguage(this.value)">
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+  </select>
+
+  <button class="toggle-btn" onclick="toggleTables()" id="toggle-btn">Afficher CSS3</button>
+
+  <table id="table-css2">
+    <thead>
+      <tr>
+        <th id="th-selector">Sélecteur</th>
+        <th id="th-example">Exemple</th>
+        <th id="th-description">Description</th>
+      </tr>
+    </thead>
+    <tbody id="tbody-css2"></tbody>
+  </table>
+
+  <table id="table-css3" class="hidden">
+    <thead>
+      <tr>
+        <th id="th3-selector">Sélecteur</th>
+        <th id="th3-example">Exemple</th>
+        <th id="th3-description">Description</th>
+      </tr>
+    </thead>
+    <tbody id="tbody-css3"></tbody>
+  </table>
+
+  <footer id="footer">Signé : Charns Code</footer>
+
+  <script src="script1.js"></script>
+</body>
+</html>
